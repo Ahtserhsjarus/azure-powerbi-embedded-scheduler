@@ -117,9 +117,3 @@ This project provides an automated solution to schedule the **Start (Resume)** a
 6.  **Logic:** Operator: Greater than | Threshold: 0.
 7.  **Actions:** Create Action Group (`Email-IT-Admin`) -\> Add your email address.
 8.  **Details:** Name the rule `Alert-PowerBI-Scaler-Failure`.
-
------
-
-## 4\. Final PowerShell Code
-
-Save this code into your repository as `PowerBI-Capacity-Scaler.ps1`.
